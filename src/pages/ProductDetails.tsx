@@ -62,13 +62,13 @@ export default function ProductDetails() {
             </button>
           </div>
 
-          <div className="grid gap-8 lg:grid-cols-[55%_30%_15%] lg:items-start">
+          <div className="grid gap-8 md:grid-cols-[1.1fr_0.9fr] lg:grid-cols-[55%_30%_15%] lg:items-start">
             <div>
               <ProductGallery images={galleryImages} />
             </div>
 
-            <div className="">
-              <div className="lg:sticky lg:top-24 grid gap-6 rounded-[2.5rem] border border-white/10 bg-white/5 p-6 shadow-soft">
+            <div className="grid gap-6">
+              <div className="grid gap-6 rounded-[2.5rem] border border-white/10 bg-white/5 p-6 shadow-soft">
               <div className="space-y-5">
                 <div className="flex flex-wrap items-center gap-3">
                   <span className="rounded-full border border-brand-accent/20 bg-brand-accent/10 px-4 py-2 text-[11px] uppercase tracking-[0.3em] text-brand-accent">
@@ -155,7 +155,7 @@ export default function ProductDetails() {
               </div>
             </div>
 
-            <aside className="space-y-8 rounded-[2.5rem] border border-white/10 bg-white/5 p-6 shadow-soft lg:sticky lg:top-24">
+            <aside className="space-y-8 rounded-[2.5rem] border border-white/10 bg-white/5 p-6 shadow-soft">
               <div className="rounded-3xl border border-white/10 bg-brand-900/70 p-6">
                 <p className="text-sm uppercase tracking-[0.3em] text-brand-accent">Quick info</p>
                 <div className="mt-4 space-y-4 text-sm text-slate-300">

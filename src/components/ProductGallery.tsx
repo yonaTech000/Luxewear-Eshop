@@ -185,7 +185,7 @@ export function ProductGallery({ images }: ProductGalleryProps) {
         </div>
         <div
           ref={imageContainerRef}
-          className="relative h-[45vh] md:h-[55vh] lg:h-[65vh] overflow-hidden rounded-[2rem] bg-slate-950/90"
+          className="relative h-auto min-h-[55vh] md:min-h-[70vh] lg:min-h-[85vh] xl:min-h-[90vh] overflow-hidden rounded-[2rem] bg-slate-950/90"
           onMouseEnter={() => {
             setIsHovering(true);
             if (scale === 1) setScale(1.05);
