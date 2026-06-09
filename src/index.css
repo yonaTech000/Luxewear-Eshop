@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --brand-gold: #d4af37;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-brand-900 text-slate-100 antialiased;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+::selection {
+  background: rgba(212, 175, 55, 0.24);
+  color: white;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.backdrop-glow {
+  backdrop-filter: blur(18px);
+}
+
+.brand-gold {
+  background-color: var(--brand-gold);
+  color: #0b0b0b;
+}
+
+.text-gold {
+  color: var(--brand-gold);
+}
