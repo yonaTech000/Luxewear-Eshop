@@ -51,14 +51,32 @@ export default function Collection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="mb-12"
+          className="mb-12 lg:flex lg:items-end lg:justify-between"
         >
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Shop {collection.name}
-          </h2>
-          <p className="text-slate-400">
-            {collectionProducts.length} items available in this collection
-          </p>
+          <div>
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
+              Shop {collection.name}
+            </h2>
+            <p className="text-slate-400">
+              {collectionProducts.length} items available in this collection
+            </p>
+          </div>
+          <div className="mt-6 flex flex-wrap gap-3 lg:mt-0">
+            <a
+              href="/shop"
+              className="inline-flex items-center justify-center rounded-full border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
+            >
+              Browse all styles
+            </a>
+            <a
+              href={createWhatsAppLink(`Hello LuxeWear Kenya, I would like to explore products in the ${collection.name} collection.`)}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center justify-center rounded-full bg-brand-whatsapp px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-brand-whatsapp/95"
+            >
+              Ask on WhatsApp
+            </a>
+          </div>
         </motion.div>
 
         {collectionProducts.length > 0 ? (
@@ -102,7 +120,7 @@ export default function Collection() {
         whileInView={{ opacity: 1 }}
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
-        className="bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 mx-4 md:mx-8 my-12 rounded-3xl px-8 py-12 text-center"
+        className="bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 mx-4 md:mx-8 my-12 rounded-3xl px-8 py-12 text-center lg:mx-auto lg:max-w-6xl lg:px-12"
       >
         <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">
           Can't find what you're looking for?

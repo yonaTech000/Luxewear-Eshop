@@ -44,27 +44,27 @@ export default function Shop() {
       />
       <section className="px-6 py-16 lg:px-10">
         <div className="mx-auto max-w-7xl">
-          <div className="mb-12 flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
-            <div>
+          <div className="mb-12 flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+            <div className="max-w-2xl">
               <p className="text-sm uppercase tracking-[0.32em] text-brand-accent">Shop</p>
               <h1 className="mt-3 text-4xl font-semibold text-white">Explore our full collection</h1>
-              <p className="mt-4 max-w-2xl text-slate-300">
+              <p className="mt-4 text-slate-300">
                 Filter products by category, sort by price, and inquire instantly via WhatsApp for each item.
               </p>
             </div>
-            <div className="grid gap-3 sm:grid-cols-3">
-              <button className="inline-flex items-center justify-center gap-2 rounded-full border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:bg-brand-accent/10">
+            <div className="flex flex-wrap items-center justify-start gap-3 lg:justify-end">
+              <button className="inline-flex min-w-[140px] items-center justify-center gap-2 rounded-full border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:bg-brand-accent/10">
                 <Filter className="h-4 w-4" />
                 Popular
               </button>
-              <button className="inline-flex items-center justify-center gap-2 rounded-full border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:bg-brand-accent/10">
+              <button className="inline-flex min-w-[140px] items-center justify-center gap-2 rounded-full border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:bg-brand-accent/10">
                 <ArrowDownUp className="h-4 w-4" />
                 Trendy
               </button>
             </div>
           </div>
 
-          <div className="grid gap-6 rounded-[2.5rem] border border-white/10 bg-black/60 p-6 shadow-soft sm:grid-cols-[1.2fr_0.8fr]">
+          <div className="grid gap-6 rounded-[2.5rem] border border-white/10 bg-black/60 p-6 shadow-soft sm:grid-cols-[1.2fr_0.8fr] lg:grid-cols-[1.4fr_0.6fr] lg:p-8">
             <div className="space-y-5">
               <label className="block text-sm font-semibold text-slate-200">Search products</label>
               <div className="relative">
@@ -121,11 +121,11 @@ export default function Shop() {
             </div>
           </div>
 
-          <div className="mt-10 flex items-center justify-between gap-4 rounded-[2rem] border border-white/10 bg-white/5 p-6 text-sm text-slate-300 shadow-soft">
+          <div className="mt-10 flex flex-col gap-3 rounded-[2rem] border border-white/10 bg-white/5 p-6 text-sm text-slate-300 shadow-soft sm:flex-row sm:items-center sm:justify-between">
             <p>
               Showing <span className="font-semibold text-white">{filtered.length}</span> products for <span className="font-semibold text-white">{category}</span>
             </p>
-            <p className="hidden sm:inline">Sorted by <span className="font-semibold text-white">{sortOptions.find((option) => option.value === sort)?.label}</span></p>
+            <p className="text-slate-300">Sorted by <span className="font-semibold text-white">{sortOptions.find((option) => option.value === sort)?.label}</span></p>
           </div>
 
           <div className="mt-6 grid gap-6 xl:grid-cols-3">
